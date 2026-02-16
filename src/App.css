@@ -1,0 +1,41 @@
+/* Faz o fundo cobrir toda a tela */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  justify-content: center;   /* Centraliza horizontalmente */
+  align-items: center;       /* Centraliza verticalmente */
+  height: 100vh;             /* Ocupa toda a altura da tela */
+  background-image: url('/Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0.jpg'); /* Exemplo de papel de parede */
+  background-size: cover;    /* Faz a imagem cobrir todo o viewport */
+  background-position: center;
+}
+
+input {
+  padding: 12px 20px;
+  font-size: 18px;
+  border-radius: 25px;
+  border: 2px solid rgba(255,255,255,0.6);
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  width: 280px;                /* largura inicial */
+  transition: all 0.3s ease;   /* animação suave */
+  backdrop-filter: blur(6px);  /* efeito vidro fosco */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+input:focus {
+  width: 420px;                /* cresce horizontalmente */
+  border-color: #fff;
+  background: rgba(255,255,255,0.3);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
