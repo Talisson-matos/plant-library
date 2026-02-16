@@ -1,73 +1,95 @@
-# React + TypeScript + Vite
+# 🌱 Plant Library UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é uma aplicação em **React + Vite** que demonstra um carrossel interativo com **menu em leque**, além de um **input centralizado com efeito de expansão**.  
+O objetivo é criar uma experiência visual elegante e dinâmica para navegação entre sessões (ex.: plantas, slides, conteúdos).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Funcionalidades
 
-## React Compiler
+- **Carrossel de slides** com:
+  - Texto lateral à esquerda.
+  - Setas de navegação (desabilitadas no início/fim).
+  - Thumbnails inferiores da sessão atual.
+- **Menu em leque (fan menu)**:
+  - Aparece apenas no último slide da sessão atual.
+  - Botão central semi-circular para retornar ao menu inicial.
+  - Quatro botões circulares em disposição semi-circular para abrir novas sessões.
+  - Animação suave de abertura e recolhimento automático.
+- **Input centralizado**:
+  - Ocupa o meio da tela.
+  - Expande horizontalmente quando recebe foco.
+  - Estilo moderno com efeito de vidro fosco.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📸 Demonstração
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Tela inicial com input
+![Input centralizado](docs/images/input.png)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Carrossel com thumbnails
+![Carrossel](docs/images/carousel.png)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Menu em leque aberto
+![Menu em leque](docs/images/fan-menu.png)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🛠️ Tecnologias utilizadas
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [CSS3](https://developer.mozilla.org/docs/Web/CSS)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 📂 Estrutura do projeto
+
+
+---
+
+## 🖼️ Capturas de tela
+
+### Input centralizado com expansão
+![Input centralizado](docs/images/input.png)
+
+### Carrossel com thumbnails
+![Carrossel](docs/images/carousel.png)
+
+### Menu em leque aberto
+![Menu em leque](docs/images/fan-menu.png)
+
+---
+
+## 📖 Como funciona
+
+1. **Input inicial**  
+   - Centralizado no meio da tela.  
+   - Ao receber foco, expande horizontalmente com efeito suave.  
+
+2. **Carrossel de slides**  
+   - Navegação com setas laterais.  
+   - Thumbnails inferiores mostram apenas os slides da sessão atual.  
+
+3. **Menu em leque**  
+   - Surge apenas no último slide da sessão atual.  
+   - Botão central semi-circular retorna ao menu inicial.  
+   - Quatro botões circulares em disposição semi-circular abrem novas sessões.  
+   - Ao selecionar uma sessão, o leque se recolhe automaticamente.  
+
+---
+
+## ▶️ Executando o projeto
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/Talisson-matos/plant-library.git
+   cd plant-library
+
+
+
+---
+
+👉 Sugestão: como você já tem o repositório no GitHub (`Talisson-matos/plant-library`), basta colocar este arquivo como `README.md` na raiz.  
+Se quiser, eu posso te ajudar a criar um **GIF animado** mostrando o leque abrindo e recolhendo, para deixar o README ainda mais impactante. Deseja que eu te mostre como gerar esse GIF com uma ferramenta simples?
